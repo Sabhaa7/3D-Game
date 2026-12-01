@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - PhysicsObject
+  - crateee
   layers:
   - Default
   - TransparentFX
